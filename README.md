@@ -5,9 +5,9 @@ all of my attempts at learning swift
 - I have just noticed i failed to name the Sources folder right... I accidentally called them source
 - and i also managed to use the wrong folder layout/structure too 🫠
 - its sorta supposed to be kinda like this:
-`  MyApp/
+``` MyApp/
 ├── Package.swift
 └── Sources/
     └── MyApp/
         ├── ContentView.swift
-        └── PageOne.swift`
+        └── PageOne.swift```
