@@ -2,20 +2,19 @@
 import PackageDescription
 
 let package = Package(
-    name: "test app",
+    name: "day3",
     platforms: [
         .iOS("26.0"),
-        .macOS(.v14),
     ],
     products: [
         .library(
-            name: "test app",
-            targets: ["test app"]
+            name: "day3",
+            targets: ["day3"]
         ),
     ],
     targets: [
         .target(
-            name: "test app"
+            name: "day3"
         ),
     ]
 )
