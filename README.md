@@ -12,3 +12,5 @@ all of my attempts at learning swift
         ├── ContentView.swift
         └── PageOne.swift 
 ```
+
+### Side-note: i fixed the folder layout for day 4 and will remember to do it correctly from now on.
